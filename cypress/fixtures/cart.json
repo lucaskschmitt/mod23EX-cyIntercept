@@ -1,0 +1,11 @@
+{
+    "success": true,
+    "cart": {
+        "_id": "68c3206f50940020c8aad878",
+        "products": [],
+        "userId": "67f55de836e994dfd8baa11a",
+        "createdAt": "2025-09-11T19:18:07.747Z",
+        "updatedAt": "2025-09-16T17:51:52.963Z",
+        "__v": 0
+    }
+}
